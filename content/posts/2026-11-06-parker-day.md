@@ -24,7 +24,7 @@ The book takes as its theme a single day, Saturday, 29th September 1923, when
 the Palestine Mandate became law and the British Empire reached its greatest
 extent, covering an incredible quarter of the world’s land area; by far the
 largest empire the world had ever known. Parker circumnavigates the globe,
-following the sun, from the most remote pacific islands, through Australia,
+following the sun, from the most remote Pacific islands, through Australia,
 Asia, Africa, and ending in the Caribbean island of Jamaica. At each stop he
 picks a key character to build his narrative around; colonial administrator
 Arthur Grimble in the Gilbert Islands, E.M. Forster in India, George Orwell in
@@ -40,7 +40,7 @@ themselves were very poorly treated by the colonial administration and
 eventually had to be resettled in Fiji. It’s given as a case study for the
 tensions between commercial pressures and the paternalistic concerns of
 Imperial administrators. Several successive governors of the islands complained
-about the treatment of the islanders, but where sacked after pressure from the
+about the treatment of the islanders, but were sacked after pressure from the
 mining company. Parker features a colonial administrator, Arthur Grimble, who
 spent fifteen years in the Gilbert Islands. He is the epitome of the
 paternalistic Empire builder; fluent in Gilbertese and good friends with all
@@ -53,19 +53,19 @@ the work of the missionaries, who he clashed with on several occasions.
 
 Next we turn to Australia, looking north at the expansionist Japanese, worried
 that their large empty island was vulnerable to attack. The Japanese in turn
-seethed with indignation at the white-supremicist assumptions of the Empire.
+seethed with indignation at the white-supremacist assumptions of the Empire.
 Australian strategic planning envisioned increasing the population to 100
 million people to counter the threat. Insane when you think that there were
-only 5 million at the time and even today there are less than 30 million. They
+only 5 million at the time and even today there are fewer than 30 million. They
 instituted a massive funded programme of migration from Britain, but attempts
-to settle the newcomers in the barren outback were mostly failures, instead
-they drifted the cities joining the ranks of the urban unemployed and driving
+to settle the newcomers in the barren outback were mostly failures; instead
+they drifted to the cities joining the ranks of the urban unemployed and driving
 down local wages, which made migration ever more unpopular with the locals.
 
-India was the “jewel in the crown”. It’s population accounted for over 70% of
+India was the “jewel in the crown”. Its population accounted for over 70% of
 the people ruled by the British. It was also the place where the logic of
 liberal democracy and self-determination came head-to-head with the realities
-of imperial rule. It was impossible to square human rights, equality with the
+of imperial rule. It was impossible to square human rights and equality with the
 imperial ideology of white-supremacy. Parker details the life of Jawaharlal
 Nehru, the son of a wealthy westernised family, educated in England, more
 comfortable speaking English than Hindi, but who became the leader of the
@@ -73,7 +73,7 @@ Indian National Congress and eventually the first Indian Prime Minister. The
 British in India were terrified of a repeat of the Indian Mutiny, and often
 overreacted to rioting and demonstrations. This came to a head with the
 Amritsar Massacre of 1919, when General Dyer’s troops opened fire on thousands
-of unarmed people killing around 1500. It crystalised opposition to British
+of unarmed people killing around 1500. It crystallised opposition to British
 rule and led to Mahatma Gandhi’s programme of unarmed resistance. The
 government in Britain looked at various options for increasing Indian
 representation and even dominion status, but the die was cast and by the mid
@@ -87,9 +87,9 @@ tour. It was a disaster, with many of the staged events empty of the hoped for
 crowds. The prince himself hated India. As soon as he’d boarded his ship for
 home there were widespread arrests, including Nehru and his father. Gandhi was
 initially considered untouchable, but eventually even he was detained. Parker
-centers the action around E.M. Forster who became a publicist and supporter of
+centres the action around E.M. Forster who became a publicist and supporter of
 the Indian cause, and even worked as personal secretary for a native prince
-for` a while.
+for a while.
 
 Parker moves next to Malaysia, or what was then the Federated Malay States. He
 describes the large scale Chinese migration to Malaysia that predated British
@@ -101,7 +101,7 @@ He introduces Hugh Clifford, one of the greatest imperial administrators who
 had worked in Malaya for over twenty years. He was often accused of “going
 native”, and sometimes appeared to care more for the Malays than the Empire.
 Parker uses him to illustrate the contradictions between the ideas of
-trusteeship and civilisation. Should indigenous culture and it’s agrarian
+trusteeship and civilisation. Should indigenous culture and its agrarian
 economic model be preserved, with all the inhumane poverty and injustice that
 implies, or should the empire impose its values on the ruled? Many in Malaya,
 including Clifford, thought that education, especially in English, “spoiled”
@@ -123,7 +123,7 @@ imperial policeman for five years from the age of just 19. Burma in the 1920s
 was seething with hatred for British rule. As a policeman Orwell was a target
 for the Burmese hatred and also the tool of their oppression. His reaction was
 to despise both the Burmese and his role as an agent of Imperial rule. Again
-the theme of white-supremacy and a lack of British understanding of the local
+it was white-supremacy and a lack of British understanding of the local
 social-economy and culture that contributed to the friction. Unlike in Malaya,
 the British made the mistake of removing the ruling family and elite, and
 instead instigating direct rule under a British administration.
@@ -133,12 +133,12 @@ trading interest followed by formal colonisation took place through the 19th
 century. By all accounts the character of British rule was particularly brutal
 with forced labour, floggings, and harsh repression of any political movements.
 Here was the clearest friction between white settlers in the highlands - the
-famous Happy Valley - and London, with the settler’s brutality towards the
+famous Happy Valley - and London, with the settlers’ brutality towards the
 Africans at odds with the paternalism of the Colonial Office. Indian
 immigration to Kenya and Uganda was significant throughout the colonial period
 and there was much agitation among the Indian immigrants for equal rights with
 the white population. Eventually the Colonial Office came up with a fudge,
-saying that the native African’s interests should come first, but this was but
+saying that the native Africans’ interests should come first, but this was but
 a fig leaf for white domination.
 
 Finally we reach the Caribbean, some of Britain’s oldest colonies. Parker tells
@@ -152,13 +152,13 @@ showed a very light touch, simply agreeing not to allow Garvey a visa, but
 doing little to prevent the activities of his organisation. Eventually Garvey’s
 own hubris and lack of organisational talent caused his own downfall, but he
 undoubtedly influenced the generation of independence leaders who arose after
-WWII. A final chapter described the Freetown Technical School for Girls founded
+WWII. A final chapter describes the Freetown Technical School for Girls founded
 by Adelaide Casey-Hayford, who also attempted to bolster black-pride by
 forsaking European dress and encouraging native arts and crafts.
 
 This is an ambitious book. Parker was always in danger of skirting too lightly
 over such a massive canvas. Partly he gets away with it by simply ignoring
-large swathes of the Empire. Neither the Middle East, Canada, nor Ireland are
+large swathes of the Empire. The Middle East, Canada and Ireland are not
 mentioned. Rather it’s the little known corners of the Empire that make the
 book so fascinating. Perhaps he should also have ignored Australia and India as
 well, since their stories are well documented elsewhere? I found the chapters
@@ -169,22 +169,22 @@ conflicting interests; the administrators on the ground, often barely in touch
 with the Colonial Office in London; the traders, planters, miners, and various
 other commercial interests; the police and army; the settlers, both from the UK
 and other parts of the empire - the Indians in Uganda for example; and finally
-the populations of the territories - the colonised -  often themselves
+the populations of the territories - the colonised - often themselves
 splintered into competing groups. Behind it all was the military might of the
 British state and the overwhelming power of the Royal Navy. The contradiction
 that had always been at the core of the Empire; on the one hand the
 enlightenment ideal of individual human-rights and equality, on the other the
 false-darwinian claims of white-supremacy, grew steadily more stark as the
 period progressed. How could a paternalistic government that claimed to rule in
-the interests of the people also massacre them by the hundreds at Amrisar? The
+the interests of the people also massacre them by the hundreds at Amritsar? The
 justifications wore thin as the hostility of the ruled against the arrogance
 and increasing racial isolation of the rulers approached the tipping point of
 violent insurrection. WWII marked its death knell. Britain in reality was a
-geo-political loser of that conflict. It could no longer impose its will
-without the backing of a United States that had no interest in propping the
+geopolitical loser of that conflict. It could no longer impose its will
+without the backing of a United States that had no interest in propping up the
 colonialism it had itself escaped two hundred years before. The Suez Crisis in
 1956 was the final nail in the coffin; but that’s a different book. I
-thoroughly enjoyed this tour-de-horizon. Matthew Parker writes fluently. The
+thoroughly enjoyed this tour d’horizon. Matthew Parker writes fluently. The
 device of using individual mini-biographies to highlight the main themes of
 each colonial territory gave the book a very human dimension. As with any good
 book, it left me wanting to know so much more.
