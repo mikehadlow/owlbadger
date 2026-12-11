@@ -31,8 +31,8 @@ Arthur Grimble in the Gilbert Islands, E.M. Forster in India, George Orwell in
 Burma, Marcus Garvey in Jamaica, and many others. At each stop, he explores the
 history, contradictions, compromises, and cruelties of colonial rule.
 
-The book opens at the furthest eastern boundary of the Empire, Ocean Island in
-the Gilberts (today Banaba), which was ecologically devastated by phosphate
+The book opens at the furthest eastern boundary of the Empire, Ocean Island (today
+Banaba) in the Gilberts, which was ecologically devastated by phosphate
 mining. The entire centre of the island was excavated leaving a barren
 wasteland. The fertilizer produced from the phosphates allowed extensive
 agricultural production in Australia and New Zealand, but the Islanders
@@ -47,17 +47,18 @@ paternalistic Empire builder; fluent in Gilbertese and good friends with all
 the leading families of Ocean Island. He tried to work for the benefit of the
 islanders, but was never in any doubt that they were better off inside the
 empire, and, like children, unable to fend for themselves in the modern world.
-As an anthropologist he was also conflicted by his desire to encourage native
+As an anthropologist he was also torn between his desire to encourage native
 culture and the commercial and cultural encroachments of the Empire, especially
 the work of the missionaries, who he clashed with on several occasions.
 
-Next we turn to Australia, looking north at the expansionist Japanese, worried
-that their large empty island was vulnerable to attack. The Japanese in turn
+Next we turn to Australia, where an anxious population looked north at the
+expansionist Japanese, worried that their large empty island was vulnerable to
+attack. The Japanese in turn
 seethed with indignation at the white-supremacist assumptions of the Empire.
 Australian strategic planning envisioned increasing the population to 100
 million people to counter the threat. Insane when you think that there were
 only 5 million at the time and even today there are fewer than 30 million. They
-instituted a massive funded programme of migration from Britain, but attempts
+instituted a massive state-funded programme of migration from Britain, but attempts
 to settle the newcomers in the barren outback were mostly failures; instead
 they drifted to the cities joining the ranks of the urban unemployed and driving
 down local wages, which made migration ever more unpopular with the locals.
@@ -86,7 +87,7 @@ British veto. Into this standoff came the Prince of Wales on an ill advised
 tour. It was a disaster, with many of the staged events empty of the hoped for
 crowds. The prince himself hated India. As soon as he’d boarded his ship for
 home there were widespread arrests, including Nehru and his father. Gandhi was
-initially considered untouchable, but eventually even he was detained. Parker
+initially considered too dangerous to arrest, but eventually even he was detained. Parker
 centres the action around E.M. Forster who became a publicist and supporter of
 the Indian cause, and even worked as personal secretary for a native prince
 for a while.
@@ -110,7 +111,7 @@ Congress in India, with its cadre of well educated middle-class Indians
 demanding equality and representation, and argued that the same should not be
 allowed to happen in Malaya. The Malays were some of the more passive
 indigenous inhabitants of the empire, rarely giving the British administrators
-any trouble. Parker relates the sexual relations between the British male civil
+any trouble. Parker describes the sexual relationships between the British male civil
 servants and female Malays. Many administrators took Malay mistresses,
 especially before WWI, although it was less tolerated in the 20s and 30s as
 more women arrived from Britain as wives. Gradually the separation between the
@@ -138,7 +139,7 @@ Africans at odds with the paternalism of the Colonial Office. Indian
 immigration to Kenya and Uganda was significant throughout the colonial period
 and there was much agitation among the Indian immigrants for equal rights with
 the white population. Eventually the Colonial Office came up with a fudge,
-saying that the native Africans’ interests should come first, but this was but
+saying that the native Africans’ interests should come first, but this was merely
 a fig leaf for white domination.
 
 Finally we reach the Caribbean, some of Britain’s oldest colonies. Parker tells
@@ -152,16 +153,16 @@ showed a very light touch, simply agreeing not to allow Garvey a visa, but
 doing little to prevent the activities of his organisation. Eventually Garvey’s
 own hubris and lack of organisational talent caused his own downfall, but he
 undoubtedly influenced the generation of independence leaders who arose after
-WWII. A final chapter describes the Freetown Technical School for Girls founded
-by Adelaide Casey-Hayford, who also attempted to bolster black-pride by
+WWII. A final chapter describes the technical school for girls in Freetown, Sierra
+Leone, founded by Adelaide Casely-Hayford, who also attempted to bolster black-pride by
 forsaking European dress and encouraging native arts and crafts.
 
 This is an ambitious book. Parker was always in danger of skirting too lightly
 over such a massive canvas. Partly he gets away with it by simply ignoring
 large swathes of the Empire. The Middle East, Canada and Ireland are not
 mentioned. Rather it’s the little known corners of the Empire that make the
-book so fascinating. Perhaps he should also have ignored Australia and India as
-well, since their stories are well documented elsewhere? I found the chapters
+book so fascinating. Perhaps he should also have ignored Australia and India,
+since their stories are well documented elsewhere? I found the chapters
 on the Gilberts, Malaya, Africa, and the Caribbean the most interesting since I
 knew so little about them before reading this. The key lesson of the book is
 that the Empire was no monolithic bureaucracy, but very much a patchwork of
@@ -172,19 +173,20 @@ and other parts of the empire - the Indians in Uganda for example; and finally
 the populations of the territories - the colonised - often themselves
 splintered into competing groups. Behind it all was the military might of the
 British state and the overwhelming power of the Royal Navy. The contradiction
-that had always been at the core of the Empire; on the one hand the
+that had always been at the core of the Empire - on the one hand the
 enlightenment ideal of individual human-rights and equality, on the other the
-false-darwinian claims of white-supremacy, grew steadily more stark as the
+pseudo-Darwinian claims of white-supremacy - grew steadily more stark as the
 period progressed. How could a paternalistic government that claimed to rule in
 the interests of the people also massacre them by the hundreds at Amritsar? The
 justifications wore thin as the hostility of the ruled against the arrogance
 and increasing racial isolation of the rulers approached the tipping point of
-violent insurrection. WWII marked its death knell. Britain in reality was a
+violent insurrection. WWII sounded its death knell. Britain in reality was a
 geopolitical loser of that conflict. It could no longer impose its will
 without the backing of a United States that had no interest in propping up the
 colonialism it had itself escaped two hundred years before. The Suez Crisis in
-1956 was the final nail in the coffin; but that’s a different book. I
-thoroughly enjoyed this tour d’horizon. Matthew Parker writes fluently. The
+1956 was the final nail in the coffin; but that’s a different book.
+
+I thoroughly enjoyed this tour d’horizon. Matthew Parker writes fluently. The
 device of using individual mini-biographies to highlight the main themes of
 each colonial territory gave the book a very human dimension. As with any good
 book, it left me wanting to know so much more.
