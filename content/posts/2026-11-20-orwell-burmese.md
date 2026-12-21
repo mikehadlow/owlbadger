@@ -10,7 +10,7 @@ started = "2026-11-16"
 completed = "2026-11-20"
 tags = ["Book", "Interwar", "Fiction"]
 +++
-George Orwell’s Burmese Days is the third book in my little sub-section of this
+George Orwell’s Burmese Days is the third book in my little Empire sub-section of this
 year’s Interwar reading list. By pure coincidence it also figured prominently
 in Matthew Parker’s One Fine Day; the chapter on Burma was almost entirely
 constructed around Orwell’s time there. My Interwar reading list has itself
