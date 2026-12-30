@@ -8,6 +8,6 @@ image = "/img/carr-month.jpg"
 book-author = "J. L. Carr"
 started = "2026-11-21"
 completed = "2026-11-23"
-tags = ["Book", "Interwar"]
+tags = ["Book", "Interwar", "Book Club", "Fiction"]
 +++
 TODO
